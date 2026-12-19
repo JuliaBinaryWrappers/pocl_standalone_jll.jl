@@ -1,155 +1,155 @@
 [[pocl_standalone]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "71a820e530fbaab5b420b1f8aa5c66ce4ab9ec52"
+git-tree-sha1 = "6b90f2c37f13c3e85347befb67cea4ee1bf75ceb"
 libc = "glibc"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "52b5db21fc036913d45fee10f05244afab6ccd8a4918c8b2259f2fa8d8cdc8e6"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "834eae0cec8870bf055df870ba28381959faf71804ee0403a0eead7a3575d411"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.i686-linux-gnu-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2ec71567a8e6a937f682d5f3553e1c2ffc0091a9"
+git-tree-sha1 = "e09561cd021f3457f8465bf74182ad4c265e80e5"
 libc = "glibc"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "c6b5e223095f7fc65803748daf6028c2d749590ce905f5ede5ec2be9f19e2ffb"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "129cc8942c508d9bda9f1b9241b6924abaabf1a7780ff79c7879a32f56ae90f9"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.x86_64-linux-gnu-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8e92caac0f385db9c91dcda6bb8564f2171ff467"
+git-tree-sha1 = "22d3f771201479fb40be36bdf60faa0a1c142716"
 libc = "glibc"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "5b76e3c4ac7c2afe712e335dc797d82a9d11ed88c62fa4186e7c016012d85438"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "27ae0623d3c2aea5067165b1d6660934c89dfedc4c13378f8a7950766ed67155"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.aarch64-linux-gnu-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "abdde28b729415a191e9b1903ab265b64305b09a"
+git-tree-sha1 = "e439ed0a4715f493f1b810411ec6ba6b26c3e442"
 libc = "glibc"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "ca8c51a86c392516ee38e223687a2b5f4e4404e9d11b6c31294f3762b6c59031"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "bd51279ac6c1f8a84aff6f0a0067cc6aaa9520abb1d1c1d1b5c1be78228fdb07"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bac75ff83dbbfd77f3bb7e5f35ded071978a8e84"
+git-tree-sha1 = "8535176f97f30869f745c62306bea61537ba761d"
 libc = "glibc"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "c582f078b7b6a3d87a75a7547836f880c21bfbf6e740b02a36bd830b802e6b55"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "7c19f77205e09a43d13cd8d37ed8ecc13063a50fc56d2e1d7975537d80a4c056"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5fcbd36bef1d2702e4110e12712bba50a243f27b"
+git-tree-sha1 = "1afee76c2b774efaef245d7dbd3e569f7084bbc7"
 libc = "glibc"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "1d65055c0014cbd589774f02940d98db42a4418c08a38208de5a800967556b8f"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "292214b90030d996d58d5e6bc68642636936a1f56f9b07f2175b3ca6f4b01548"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f247d5bbcc715fff011d4391bd8b4809f8afb415"
+git-tree-sha1 = "506da6635d1ac4f840aaf8cfbba5e12186ff610e"
 libc = "glibc"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "79d234b37a73315e21911506c0d4e994ebd537db7f36f6cb4b0344fc3247d47e"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "916382452aa471687f7b076cd93df02af8fe40b04c17b7e5bd8260c3a15b5019"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.riscv64-linux-gnu-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0559a689062b087d0d85ac11b78fbf1fc070fbff"
+git-tree-sha1 = "16d1db19d34a0abf9b383dcbe128355ce9a690e9"
 libc = "musl"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "af21b5a251ac1a8b2eb6c1da24bc96a3be6d7b1e97c8acf38bb9eeb68049f7e6"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "aa868d8585d18abd65c23a56642dd4cb792acc567470aa78b6acb880a8ce8749"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.x86_64-linux-musl-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ff86eea921f1ac0e75fab9585386ec6f7d534de2"
+git-tree-sha1 = "836f4bb573c72d1e7c9f5b9c49ac848bf70ab8d7"
 libc = "musl"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "2f80e29132dd5707f0f1684ccfea2daec1de0f44564d7a5be39e0c19eb00fc61"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "7ab2cab70beb9cb1cc4bf6147084b9d6009133e841410dd4fa9ae62519e4fcd2"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.aarch64-linux-musl-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "03f39e512893b67f8c032e8ddd49fee6ce2176b5"
+git-tree-sha1 = "9c6f8dcc2ecb59a9bb4fae6c373b2370743cfa15"
 libc = "musl"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "0b57cc1a64f1290a7ca4d3c94e5d7b33c83f92947e4ba02ca89c8b90afd5176f"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "74e2fa460fce5260ca29a8954820abbbd187d7cc85f6ad4345fa4ea443ea3d93"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "455b1f4b94a2fb155cd8cf6eafdb4e4c8e5e3e36"
+git-tree-sha1 = "58efbca9a418433aa0e01bc4c0f24916b4263e9c"
 libc = "musl"
 os = "linux"
 
     [[pocl_standalone.download]]
-    sha256 = "02b38ae2d474b387c8af1ae3b70e18ebb5d21949af2baba999b017da74f9ac9b"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "09fdff0c8124d64cc6f92d9af853a26fb7c26aab9dfa7b6e03ad8ceb19fddd52"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[pocl_standalone]]
 arch = "x86_64"
-git-tree-sha1 = "c5a69ecb0fe0274451a2ebcd1b1d4871a8eea9e3"
+git-tree-sha1 = "4974169f48a67ca3071f9e7f4de12f568d9bf10b"
 os = "macos"
 
     [[pocl_standalone.download]]
-    sha256 = "520ff2cd2493c5cfdd02c8b74fc039fd24e2d122bf353c519a024f1a876caa63"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "968d52f3f422a2a60b554878d9da23d1ca6955986a7fd8f258b41db2e51a2dd7"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.x86_64-apple-darwin.tar.gz"
 [[pocl_standalone]]
 arch = "aarch64"
-git-tree-sha1 = "c87ac0e91a922983b941a69573a45d2c1e34834f"
+git-tree-sha1 = "afd9dc8345a8c9faf9c829cc80dde14b09ed7034"
 os = "macos"
 
     [[pocl_standalone.download]]
-    sha256 = "e6df506b3e05a24e64f78a865cd4e4ed725024dd9f9cac5af0cce5237a60cb6c"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "2c0e7916834c7db22bd00c2b8bbbf3988dd15ab557fcb28f039020dba97713a6"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.aarch64-apple-darwin.tar.gz"
 [[pocl_standalone]]
 arch = "x86_64"
-git-tree-sha1 = "ae58fbf32f69c0a7dd55ce628d3c64b9a113bc70"
+git-tree-sha1 = "8f0e6484929450373f9504a48644dda1757b10c9"
 os = "freebsd"
 
     [[pocl_standalone.download]]
-    sha256 = "53b4f6f5ac13126af8b80a6fea2a9d932a7ae44d556574addfbf56e851d952db"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "51dd00d50bdbf764ffc1d13cc3a251b3c73d650c0af0a6aeaac5d04f26fb11bb"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.x86_64-unknown-freebsd.tar.gz"
 [[pocl_standalone]]
 arch = "aarch64"
-git-tree-sha1 = "9ac4d5ac7c05dab03bbb9f853b8b2b392d94461d"
+git-tree-sha1 = "e9bb55c0e301291e0433d853324337a08ca6f2d4"
 os = "freebsd"
 
     [[pocl_standalone.download]]
-    sha256 = "9dc3d3e031f66ed4220af339535cc7826f0286963ac5d5bcedeb493988646b51"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "2075923e51c6e4ec8191c114378ade95176d23938397e8031f15c18cc29ad885"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.aarch64-unknown-freebsd.tar.gz"
 [[pocl_standalone]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e3f0a690d140ad130459bd98a254c792c9ed8798"
+git-tree-sha1 = "570f989a073b9c093627767f98f6b75145ea0da0"
 os = "windows"
 
     [[pocl_standalone.download]]
-    sha256 = "3a80b8c751e4abfb488b64d3c47ef34a614a81204901820fa76e9e1650401104"
-    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+9/pocl_standalone.v7.2.3.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "a26569aa6c13386ae0e12c24aa91e88e2b104527a970ef48eab7eb4eaed75514"
+    url = "https://github.com/JuliaBinaryWrappers/pocl_standalone_jll.jl/releases/download/pocl_standalone-v7.2.3+10/pocl_standalone.v7.2.3.x86_64-w64-mingw32-cxx11.tar.gz"
